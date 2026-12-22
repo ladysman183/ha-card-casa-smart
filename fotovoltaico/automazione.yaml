@@ -1,0 +1,12 @@
+alias: "Fotovoltaico: avvisa quando avanza energia"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.rete_potenza
+    below: -1500
+    for: "00:10:00"
+actions:
+  - action: notify.notify
+    data:
+      title: "☀️ Hai energia che avanza"
+      message: "Stai vendendo più di 1500 W: è il momento buono per la lavatrice."
+mode: single

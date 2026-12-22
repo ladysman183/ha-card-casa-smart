@@ -1,0 +1,10 @@
+type: custom:ha-card-fotovoltaico
+nome: Fotovoltaico
+sole: sensor.produzione_fv_potenza
+casa: sensor.consumo_casa_potenza
+rete: sensor.rete_potenza                  # + compri, - vendi
+inverti_rete: false                        # metti true se è al contrario
+batteria: sensor.batteria_percentuale      # facoltativo
+batteria_potenza: sensor.batteria_potenza  # facoltativo: + si scarica, - si carica
+inverti_batteria: false                    # metti true se è al contrario
+oggi: sensor.produzione_fv_oggi            # facoltativo: kWh di oggi

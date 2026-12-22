@@ -1,6 +1,6 @@
 # 🏠 Card casa smart · Home Assistant
 
-<p align="center"><img src="ups/ha-card-ups.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="fotovoltaico/ha-card-fotovoltaico.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Natale, consumi, robot, batterie, porte e finestre, UPS e fotovoltaico**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -16,6 +16,7 @@
 | <a href="./batterie"><img src="batterie/anteprima.jpg" width="170"></a> | **[🔋 Batterie dei sensori](./batterie)**<br>Mai più un sensore morto senza saperlo. |
 | <a href="./porte-finestre"><img src="porte-finestre/anteprima.jpg" width="170"></a> | **[🪟 Porte e finestre](./porte-finestre)**<br>Hai chiuso tutto prima di uscire? |
 | <a href="./ups"><img src="ups/anteprima.jpg" width="170"></a> | **[🔌 Gruppo di continuità (UPS)](./ups)**<br>Salta la corrente: quanti minuti ti restano? |
+| <a href="./fotovoltaico"><img src="fotovoltaico/anteprima.jpg" width="170"></a> | **[☀️ Flussi del fotovoltaico](./fotovoltaico)**<br>Dove va l'energia del tuo sole? |
 
 ## 🚀 Come si usano
 
