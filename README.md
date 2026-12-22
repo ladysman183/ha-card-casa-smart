@@ -1,6 +1,6 @@
 # 🏠 Card casa smart · Home Assistant
 
-<p align="center"><img src="batterie/ha-card-batterie.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="porte-finestre/ha-card-porte-finestre.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Natale, consumi, robot, batterie, porte e finestre, UPS e fotovoltaico**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -14,6 +14,7 @@
 | <a href="./chi-consuma"><img src="chi-consuma/anteprima.jpg" width="170"></a> | **[⚡ Chi consuma adesso?](./chi-consuma)**<br>La classifica in diretta di chi ti fa salire la bolletta. |
 | <a href="./robot"><img src="robot/anteprima.jpg" width="170"></a> | **[🤖 Robot lavapavimenti](./robot)**<br>Il robot gira sulla dashboard e lo comandi con un tocco. |
 | <a href="./batterie"><img src="batterie/anteprima.jpg" width="170"></a> | **[🔋 Batterie dei sensori](./batterie)**<br>Mai più un sensore morto senza saperlo. |
+| <a href="./porte-finestre"><img src="porte-finestre/anteprima.jpg" width="170"></a> | **[🪟 Porte e finestre](./porte-finestre)**<br>Hai chiuso tutto prima di uscire? |
 
 ## 🚀 Come si usano
 

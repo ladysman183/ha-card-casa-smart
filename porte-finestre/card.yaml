@@ -1,0 +1,10 @@
+type: custom:ha-card-porte-finestre
+nome: Porte e finestre
+aperture:
+  - entity: binary_sensor.porta_ingresso
+    nome: Ingresso
+    tipo: porta
+  - entity: binary_sensor.finestra_cucina
+    nome: Cucina
+  - entity: binary_sensor.finestra_bagno
+    nome: Bagno

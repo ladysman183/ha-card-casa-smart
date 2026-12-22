@@ -1,0 +1,19 @@
+alias: "Finestre: avvisa se esci e c'è qualcosa di aperto"
+triggers:
+  - trigger: state
+    entity_id: zone.home
+    to: "0"
+variables:
+  aperte: >-
+    {{ expand('binary_sensor.porta_ingresso', 'binary_sensor.finestra_cucina',
+       'binary_sensor.finestra_bagno')
+       | selectattr('state', 'eq', 'on') | map(attribute='name') | join(', ') }}
+conditions:
+  - condition: template
+    value_template: "{{ aperte | length > 0 }}"
+actions:
+  - action: notify.notify
+    data:
+      title: "🪟 Hai lasciato aperto!"
+      message: "{{ aperte }}"
+mode: single
