@@ -1,0 +1,27 @@
+type: custom:ha-card-robot
+nome: Robot lavapavimenti
+robot: vacuum.robot
+batteria: sensor.robot_batteria          # facoltativo
+area: sensor.robot_area_pulita           # facoltativo: metri quadri
+tempo: sensor.robot_tempo_pulizia        # facoltativo: minuti
+trova: button.robot_play_sound           # facoltativo: se "Trova" non funziona
+stazione:                                # facoltativo: i pulsanti del tuo robot
+  - entity: button.robot_svuota_cestino
+    nome: Svuota cestino
+    icona: "🗑️"
+  - entity: button.robot_lava_mocio
+    nome: Lava mocio
+    icona: "💧"
+  - entity: button.robot_asciuga_mocio
+    nome: Asciuga mocio
+    icona: "🌬️"
+consumabili:                             # facoltativo: percentuale rimasta
+  - entity: sensor.robot_spazzola_principale
+    nome: Spazzola
+    azzera: button.robot_azzera_spazzola # facoltativo: riporta al 100%
+  - entity: sensor.robot_spazzola_laterale
+    nome: Laterale
+  - entity: sensor.robot_filtro
+    nome: Filtro
+  - entity: sensor.robot_mocio
+    nome: Mocio

@@ -1,0 +1,17 @@
+alias: "Robot: avvisa se si blocca o finisce"
+triggers:
+  - trigger: state
+    entity_id: vacuum.robot
+    to: "error"
+    id: errore
+  - trigger: state
+    entity_id: vacuum.robot
+    from: "returning"
+    to: "docked"
+    id: finito
+actions:
+  - action: notify.notify
+    data:
+      title: "🤖 Robot"
+      message: "{{ 'Si è bloccato, vai a vedere!' if trigger.id == 'errore' else 'Ha finito ed è tornato alla base.' }}"
+mode: queued
