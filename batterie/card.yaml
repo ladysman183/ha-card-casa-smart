@@ -1,0 +1,6 @@
+type: custom:ha-card-batterie
+nome: Batterie sensori
+soglia: 20        # sotto questa percentuale è da cambiare
+righe: 6          # quante mostrarne
+escludi:          # facoltativo: quelle che non ti interessano
+  - sensor.telefono_battery_level

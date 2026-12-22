@@ -1,0 +1,22 @@
+alias: "Batterie: controllo ogni sera"
+triggers:
+  - trigger: time
+    at: "19:00:00"
+variables:
+  scariche: >-
+    {% set ns = namespace(l=[]) %}
+    {% for s in states.sensor
+       if s.attributes.device_class is defined and s.attributes.device_class == 'battery'
+       and s.state | float(101) <= 20 %}
+    {% set ns.l = ns.l + [s.name ~ ' ' ~ s.state ~ '%'] %}
+    {% endfor %}
+    {{ ns.l | join(', ') }}
+conditions:
+  - condition: template
+    value_template: "{{ scariche | trim | length > 0 }}"
+actions:
+  - action: notify.notify
+    data:
+      title: "🔋 Batterie da cambiare"
+      message: "{{ scariche }}"
+mode: single
