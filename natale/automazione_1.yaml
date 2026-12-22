@@ -1,0 +1,9 @@
+alias: "Natale: accendi al tramonto"
+triggers:
+  - trigger: sun
+    event: sunset
+actions:
+  - action: homeassistant.turn_on
+    target:
+      entity_id: switch.presa_albero
+mode: single

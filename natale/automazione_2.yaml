@@ -1,0 +1,9 @@
+alias: "Natale: spegni di notte"
+triggers:
+  - trigger: time
+    at: "23:30:00"
+actions:
+  - action: homeassistant.turn_off
+    target:
+      entity_id: switch.presa_albero
+mode: single

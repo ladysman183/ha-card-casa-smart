@@ -1,0 +1,9 @@
+type: custom:ha-card-natale
+nome: Natale smart
+albero: switch.presa_albero            # la presa dell'albero
+potenza: sensor.presa_albero_potenza   # facoltativo: i watt
+luci:                                  # facoltativo: altre luci
+  - entity: switch.luci_balcone
+    nome: Balcone
+  - entity: light.presepe
+    nome: Presepe
