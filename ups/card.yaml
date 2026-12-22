@@ -1,0 +1,9 @@
+type: custom:ha-card-ups
+nome: Gruppo di continuità
+dispositivo: Server                       # cosa protegge
+stato: sensor.ups_status_data             # OL, OB, LB...
+batteria: sensor.ups_battery_charge       # percentuale
+autonomia: sensor.ups_battery_runtime     # facoltativo
+carico: sensor.ups_load                   # facoltativo
+tensione: sensor.ups_input_voltage        # facoltativo
+watt_massimi: 900                         # facoltativo: i watt scritti sull'UPS

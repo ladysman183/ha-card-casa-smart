@@ -1,0 +1,14 @@
+alias: "UPS: avvisa se manca la corrente"
+triggers:
+  - trigger: template
+    value_template: "{{ 'OB' in states('sensor.ups_status_data').split() }}"
+    id: via
+  - trigger: template
+    value_template: "{{ 'OL' in states('sensor.ups_status_data').split() }}"
+    id: tornata
+actions:
+  - action: notify.notify
+    data:
+      title: "{{ '🔌 Manca la corrente!' if trigger.id == 'via' else '✅ Corrente tornata' }}"
+      message: "Batteria UPS al {{ states('sensor.ups_battery_charge') }}%"
+mode: queued
