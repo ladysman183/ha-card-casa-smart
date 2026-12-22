@@ -1,6 +1,6 @@
 # 🏠 Card casa smart · Home Assistant
 
-<p align="center"><img src="natale/ha-card-natale.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="chi-consuma/ha-card-chi-consuma.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Natale, consumi, robot, batterie, porte e finestre, UPS e fotovoltaico**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -11,6 +11,7 @@
 | | |
 |---|---|
 | <a href="./natale"><img src="natale/anteprima.jpg" width="170"></a> | **[🎄 Albero di Natale smart](./natale)**<br>L'albero si accende con un tocco, anche sulla dashboard. |
+| <a href="./chi-consuma"><img src="chi-consuma/anteprima.jpg" width="170"></a> | **[⚡ Chi consuma adesso?](./chi-consuma)**<br>La classifica in diretta di chi ti fa salire la bolletta. |
 
 ## 🚀 Come si usano
 

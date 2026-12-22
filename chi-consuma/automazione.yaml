@@ -1,0 +1,12 @@
+alias: "Consumi: avvisa se superi la soglia"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.consumo_casa_potenza
+    above: 2800
+    for: "00:01:00"
+actions:
+  - action: notify.notify
+    data:
+      title: "⚡ Consumo alto"
+      message: "La casa sta usando {{ states('sensor.consumo_casa_potenza') }} W. Spegni qualcosa!"
+mode: single

@@ -1,0 +1,16 @@
+type: custom:ha-card-chi-consuma
+nome: Chi consuma adesso?
+totale: sensor.consumo_casa_potenza   # facoltativo: il misuratore generale
+tariffa: 0.25                         # euro per kWh, guarda la tua bolletta
+massimo: 3000                         # potenza del tuo contratto, in watt
+righe: 6                              # quanti dispositivi mostrare
+dispositivi:
+  - entity: sensor.presa_frigo_potenza
+    nome: Frigorifero
+    icona: "🧊"
+  - entity: sensor.presa_lavatrice_potenza
+    nome: Lavatrice
+    icona: "🧺"
+  - entity: sensor.presa_tv_potenza
+    nome: TV
+    icona: "📺"
