@@ -1,0 +1,7 @@
+type: custom:ha-card-bagno
+nome: "Bagno: apro la finestra?"
+termostato: climate.bagno                       # deve dare temperatura e umidità
+esterno_temperatura: sensor.esterno_temperatura
+esterno_umidita: sensor.esterno_umidita
+presenza: binary_sensor.bagno_presenza          # facoltativo
+finestra: binary_sensor.bagno_finestra          # facoltativo

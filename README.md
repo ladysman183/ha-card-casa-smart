@@ -1,6 +1,6 @@
 # 🏠 Card casa smart · Home Assistant
 
-<p align="center"><img src="fotovoltaico/ha-card-fotovoltaico.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="bagno/ha-card-bagno.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Natale, consumi, robot, batterie, porte e finestre, UPS, fotovoltaico, bagno e tapparelle**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -17,6 +17,7 @@
 | <a href="./porte-finestre"><img src="porte-finestre/anteprima.jpg" width="170"></a> | **[🪟 Porte e finestre](./porte-finestre)**<br>Hai chiuso tutto prima di uscire? |
 | <a href="./ups"><img src="ups/anteprima.jpg" width="170"></a> | **[🔌 Gruppo di continuità (UPS)](./ups)**<br>Salta la corrente: quanti minuti ti restano? |
 | <a href="./fotovoltaico"><img src="fotovoltaico/anteprima.jpg" width="170"></a> | **[☀️ Flussi del fotovoltaico](./fotovoltaico)**<br>Dove va l'energia del tuo sole? |
+| <a href="./bagno"><img src="bagno/anteprima.jpg" width="170"></a> | **[🪟 Bagno: apro la finestra?](./bagno)**<br>Dopo la doccia conviene aprire? Te lo dice la card, con i minuti giusti. |
 
 ## 🚀 Come si usano
 

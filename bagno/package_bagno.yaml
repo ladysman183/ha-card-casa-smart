@@ -1,0 +1,97 @@
+# BAGNO: APRO LA FINESTRA? - pacchetto per Home Assistant
+# di Ladysman183 - github.com/ladysman183
+# Dove va: /config/packages/bagno_finestra.yaml, poi Verifica configurazione e Riavvia
+#
+# COSA CAMBIARE (Cmd/Ctrl + F, "Sostituisci tutto"):
+#   climate.bagno               -> il termostato del bagno
+#   sensor.esterno_temperatura  -> la temperatura esterna
+#   sensor.esterno_umidita      -> l'umidità esterna
+#   notify.notify               -> il tuo telefono, es. notify.mobile_app_iphone_di_mario
+timer:
+  bagno_arieggia:
+    name: Bagno arieggia
+    icon: mdi:window-open-variant
+    restore: true
+
+script:
+  bagno_arieggia:
+    alias: "Bagno: arieggia"
+    icon: mdi:window-open-variant
+    mode: single
+    variables:
+      minuti: >-
+        {% set ti = state_attr('climate.bagno', 'current_temperature') | float(20) %}
+        {% set ui = state_attr('climate.bagno', 'current_humidity') | float(65) %}
+        {% set te = states('sensor.esterno_temperatura') | float(10) %}
+        {% set ue = states('sensor.esterno_umidita') | float(70) %}
+        {% set gi = 6.112 * e ** (17.67 * ti / (ti + 243.5)) * ui * 2.1674 / (273.15 + ti) %}
+        {% set ge = 6.112 * e ** (17.67 * te / (te + 243.5)) * ue * 2.1674 / (273.15 + te) %}
+        {% set m = 4 + (gi - ge) - (2 if ti - te > 12 else 0) %}
+        {{ [[m | round(0) | int, 5] | max, 15] | min }}
+    sequence:
+      - if:
+          - condition: state
+            entity_id: timer.bagno_arieggia
+            state: active
+        then:
+          # era già in corso: fermo e riaccendo il termostato
+          - action: timer.cancel
+            target:
+              entity_id: timer.bagno_arieggia
+          - action: script.bagno_arieggia_ripristina
+        else:
+          # mi segno com'era il termostato, lo spengo e faccio partire il tempo
+          - action: scene.create
+            data:
+              scene_id: bagno_prima_di_arieggiare
+              snapshot_entities:
+                - climate.bagno
+          - action: climate.set_hvac_mode
+            continue_on_error: true
+            target:
+              entity_id: climate.bagno
+            data:
+              hvac_mode: "off"
+          - action: timer.start
+            target:
+              entity_id: timer.bagno_arieggia
+            data:
+              duration: "{{ '00:%02d:00' % (minuti | int) }}"
+
+  bagno_arieggia_ripristina:
+    alias: "Bagno: riaccendi il termostato"
+    icon: mdi:thermostat
+    mode: single
+    sequence:
+      - if:
+          - condition: template
+            value_template: "{{ 'scene.bagno_prima_di_arieggiare' in states.scene | map(attribute='entity_id') | list }}"
+        then:
+          - action: scene.turn_on
+            target:
+              entity_id: scene.bagno_prima_di_arieggiare
+        else:
+          # Home Assistant è stato riavviato nel frattempo: riaccendo e basta
+          - action: climate.set_hvac_mode
+            target:
+              entity_id: climate.bagno
+            data:
+              hvac_mode: heat
+
+automation:
+  - id: bagno_arieggia_fine
+    alias: "Bagno: fine arieggio"
+    description: "Quando il tempo finisce riaccende il termostato e ti ricorda di chiudere"
+    mode: single
+    triggers:
+      - trigger: event
+        event_type: timer.finished
+        event_data:
+          entity_id: timer.bagno_arieggia
+    actions:
+      - action: script.bagno_arieggia_ripristina
+      - action: notify.notify
+        continue_on_error: true
+        data:
+          title: "🪟 Bagno"
+          message: "Chiudi la finestra del bagno: l'aria è cambiata e il termostato è di nuovo acceso."
