@@ -2,7 +2,7 @@
 
 <p align="center"><img src="fotovoltaico/ha-card-fotovoltaico.gif" width="420" alt="Ultima card pubblicata"></p>
 
-**Natale, consumi, robot, batterie, porte e finestre, UPS e fotovoltaico**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
+**Natale, consumi, robot, batterie, porte e finestre, UPS, fotovoltaico, bagno e tapparelle**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
 > 🆕 **Aggiungo card nuove quasi ogni giorno.** Lascia una ⭐ per ritrovarle!
 
