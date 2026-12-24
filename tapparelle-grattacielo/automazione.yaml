@@ -1,0 +1,14 @@
+alias: "Tapparelle: chiudi al tramonto"
+description: "Chiude le tapparelle mezz'ora dopo il tramonto"
+triggers:
+  - trigger: sun
+    event: sunset
+    offset: "00:30:00"
+actions:
+  - action: cover.close_cover
+    target:
+      entity_id:
+        - cover.camera
+        - cover.bagno
+        - cover.salotto
+mode: single
