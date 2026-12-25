@@ -1,0 +1,14 @@
+type: custom:ha-card-tapparelle-tramonto
+nome: Tapparelle
+tapparelle:
+  - entity: cover.camera          # cambia con le tue
+    nome: Camera
+    notte: true                   # si chiude con il tasto Notte
+  - entity: cover.bagno
+    nome: Bagno
+    notte: true
+  - entity: cover.cucina
+    nome: Cucina
+    escludi_chiudi: true          # "Chiudi tutto" la lascia com'è
+  - entity: cover.salotto
+    nome: Salotto

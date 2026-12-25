@@ -1,6 +1,6 @@
 # 🏠 Card casa smart · Home Assistant
 
-<p align="center"><img src="tapparelle-grattacielo/ha-card-tapparelle-grattacielo.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="tapparelle-tramonto/ha-card-tapparelle-tramonto.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Natale, consumi, robot, batterie, porte e finestre, UPS, fotovoltaico, bagno e tapparelle**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -19,6 +19,7 @@
 | <a href="./fotovoltaico"><img src="fotovoltaico/anteprima.jpg" width="170"></a> | **[☀️ Flussi del fotovoltaico](./fotovoltaico)**<br>Dove va l'energia del tuo sole? |
 | <a href="./bagno"><img src="bagno/anteprima.jpg" width="170"></a> | **[🪟 Bagno: apro la finestra?](./bagno)**<br>Dopo la doccia conviene aprire? Te lo dice la card, con i minuti giusti. |
 | <a href="./tapparelle-grattacielo"><img src="tapparelle-grattacielo/anteprima.jpg" width="170"></a> | **[🌃 Tapparelle: grattacielo di notte](./tapparelle-grattacielo)**<br>Ogni tapparella è una finestra del palazzo. |
+| <a href="./tapparelle-tramonto"><img src="tapparelle-tramonto/anteprima.jpg" width="170"></a> | **[🌇 Tapparelle: facciata al tramonto](./tapparelle-tramonto)**<br>La tua casa al tramonto, con le finestre che si aprono davvero. |
 
 ## 🚀 Come si usano
 
