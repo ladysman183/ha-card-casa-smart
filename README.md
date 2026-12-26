@@ -1,6 +1,6 @@
 # 🏠 Card casa smart · Home Assistant
 
-<p align="center"><img src="tapparelle-tramonto/ha-card-tapparelle-tramonto.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="tapparelle-raggi/ha-card-tapparelle-raggi.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Natale, consumi, robot, batterie, porte e finestre, UPS, fotovoltaico, bagno e tapparelle**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -20,6 +20,7 @@
 | <a href="./bagno"><img src="bagno/anteprima.jpg" width="170"></a> | **[🪟 Bagno: apro la finestra?](./bagno)**<br>Dopo la doccia conviene aprire? Te lo dice la card, con i minuti giusti. |
 | <a href="./tapparelle-grattacielo"><img src="tapparelle-grattacielo/anteprima.jpg" width="170"></a> | **[🌃 Tapparelle: grattacielo di notte](./tapparelle-grattacielo)**<br>Ogni tapparella è una finestra del palazzo. |
 | <a href="./tapparelle-tramonto"><img src="tapparelle-tramonto/anteprima.jpg" width="170"></a> | **[🌇 Tapparelle: facciata al tramonto](./tapparelle-tramonto)**<br>La tua casa al tramonto, con le finestre che si aprono davvero. |
+| <a href="./tapparelle-raggi"><img src="tapparelle-raggi/anteprima.jpg" width="170"></a> | **[☀️ Tapparelle: raggi nella stanza](./tapparelle-raggi)**<br>Più apri, più il sole entra nella stanza. |
 
 ## 🚀 Come si usano
 
